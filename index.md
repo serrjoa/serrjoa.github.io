@@ -47,7 +47,7 @@ S. Liu, J. Serrà, K.W. Cheuk, J. Kim, W. Choi, Y. Ikemiya, W.-H. Liao, J.W. Ma,
 
 > **On the human and computer alignment of attribute-based music matches** <br>
 R. Batlle-Roca, W. Choi, J. Serrà, F. Morreale, W.-H. Liao, X. Serra, E. Gómez, & Y. Mitsufuji. <br>
-*Proc. of the AAAI Conf. on Artificial Intelligence (AAI), Special Track on AI for Social Impact*, in press. Feb 2027. <br>
+*Proc. of the AAAI Conf. on Artificial Intelligence (AAAI), Special Track on AI for Social Impact*, in press. Feb 2027. <br>
 \[[arxiv](https://arxiv.org/abs/2609.00987)\] [aaai] \[[website](https://roserbatlleroca.github.io/matcha/index.html)\] \[[code/data](https://github.com/roserbatlleroca/matcha)\]
 
 
@@ -1312,4 +1312,4 @@ Map:
 
 ---
 
-<div style="text-align: right"><i>[Last edit: September 2026]</i></div>
+<div style="text-align: right"><i>[Last edit: December 2026]</i></div>
