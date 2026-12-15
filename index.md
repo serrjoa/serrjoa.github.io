@@ -246,7 +246,8 @@ J. Pons, E. Postolache, S. Pascual, & J. Serrà <br>
 
 > **End-to-end general audio synthesis with generative networks** <br>
 S. Pascual, J. Serrà, G. Bhattacharya, C. Yeh, & J. Pons <br>
-*Patent* ES-P202230889 (Oct 17, 2022), US-63/433650 (Dec 19, 2022), US-23/34098 (Sep 29, 2023).
+*Patent* ES-P202230889 (Oct 17, 2022), US-63/433650 (Dec 19, 2022), US-23/34098 (Sep 29, 2023), US-19/121,135 (Sep 29, 2023).
+\[[gpatents](https://patents.google.com/patent/US20260378430A1/en)\]
 
 > **Universal speech enhancement with score-based diffusion** <br>
 J. Serrà, S. Pascual, J. Pons, R.O. Araz, & D. Scaini <br>
