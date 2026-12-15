@@ -222,23 +222,27 @@ E. Postolache, J. Pons, S. Pascual, & J. Serrà <br>
 *IEEE Int. Conf. on Acoustics, Speech, and Signal Processing (ICASSP)*. Jun 2023. <br>
 \[[arxiv](https://arxiv.org/abs/2210.12108)\] \[[doi](https://doi.org/10.1109/ICASSP49357.2023.10096847)\] \[[demo](http://jordipons.me/apps/adversarialPIT/)\]
 
-> **Source separation and audio analytics for audio editing** <br>
+> **Audio source separation and audio mix processing** <br>
 J. Pons, J. Serrà, S. Pascual, & G. Cengarle <br>
-*Patent* ES-P202330336 (Apr 28, 2023), US-63/512218 (Jul 6, 2023), EP-23183758.4 (Jul 6, 2023).
+*Patent* ES-P202330336 (Apr 28, 2023), US-63/512218 (Jul 6, 2023), EP-23183758.4 (Jul 6, 2023), US-19/478,947 (Apr 26, 2024).
+\[[gpatents](https://patents.google.com/patent/US20260321274A1/en)\]
 
-> **Learning text-queried sound synthesis without using text-audio pairs** <br>
+> **Method for synthesizing an audio waveform from a text description** <br>
 H.-W. Dong, X. Liu, J. Pons, G. Bhattacharya, S. Pascual, & J. Serrà <br>
-*Patent* ES-P202330333 (Apr 27, 2023).
+*Patent* ES-P202330333 (Apr 27, 2023), US-19/478,184 (Apr 25, 2024).
+\[[gpatents](https://patents.google.com/patent/US20260311682A1/en)\]
 
 > **Machine learning methods for generating parametric stereo parameters from mono signals** <br>
 J. Serrà, D. Scaini, S. Pascual, D. Arteaga, J. Pons, J. Breebaart, & G. Cengarle <br>
-*Patent* ES-P202330275 (Apr 23, 2023), US-63/499282 (May 1, 2023).
+*Patent* ES-P202330275 (Apr 23, 2023), US-63/499,282 (May 1, 2023), US-19/471,310 (Mar 27, 2024).
+\[[gpatents](https://patents.google.com/patent/US20260292425A1/en)\]
 
 ### 2022
 
-> **Adversarial permutation invariant training for universal sound separation** <br>
+> **Method for adversarial training for universal sound separation** <br>
 J. Pons, E. Postolache, S. Pascual, & J. Serrà <br>
-*Patent* ES-P202230890 (Oct 17, 2022), US-63/440568 (Jan 23, 2023), EP-23/075668 (Sep 18, 2023).
+*Patent* ES-P202230890 (Oct 17, 2022), US-63/440,568 (Jan 23, 2023), EP-23/075668 (Sep 18, 2023), US-19/121,280 (Sep 18, 2023).
+\[[gpatents](https://patents.google.com/patent/US20260148748A1/en)\]
 
 > **End-to-end general audio synthesis with generative networks** <br>
 S. Pascual, J. Serrà, G. Bhattacharya, C. Yeh, & J. Pons <br>
@@ -351,12 +355,12 @@ D. Perino, X. Yang, J. Serrà, A. Lutu, & I. Leontiadis <br>
 
 > **Method for learning an audio quality metric combining labeled and unlabeled data**<br>
 J. Serrà, J. Pons, & S. Pascual<br>
-*Patent* ES-P202030605 (Jun 22, 2020), EP-21732931.7 (Jun 21,2021), JP-2022-579132 (Jun 21, 2021), US-18/012256 (Jun 21, 2021).<br>
+*Patent* ES-P202030605 (Jun 22, 2020), EP-21732931.7 (Jun 21,2021), JP-2022-579132 (Jun 21, 2021), US-18/012,256 (Jun 21, 2021).<br>
 \[[gpatents](https://patents.google.com/patent/WO2021259842A1/)\]
 
 > **System for automated multitrack mixing in the waveform domain with a learned differentiable mixing console and controller network**<br>
 C.J. Steinmetz & J. Serrà<br>
-*Patent* ES-P202030604 (Jun 22, 2020), EP-21731213.1 (Jun 16, 2021), JP-2022-578976 (Jun 16, 2021), US-18/012245 (Jun 16, 2021).<br>
+*Patent* ES-P202030604 (Jun 22, 2020), EP-21731213.1 (Jun 16, 2021), JP-2022-578976 (Jun 16, 2021), US-18/012,245 (Jun 16, 2021).<br>
 \[[gpatents](https://patents.google.com/patent/WO2021259725A1/)\]
 
 > **Accurate and scalable version identification using musically-motivated embeddings**<br>
