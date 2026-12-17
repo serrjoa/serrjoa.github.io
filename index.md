@@ -33,17 +33,18 @@ I am a staff research scientist and team lead with [Sony Europe](https://www.son
 
 ## Preprints <a name="pub-preprints"></a>
 
-> **Distilling diffusion score discrepancy for efficient training data attribution** <br>
-S. Liu, J. Serrà, K.W. Cheuk, J. Kim, W. Choi, Y. Ikemiya, W.-H. Liao, J.W. Ma, & Y. Mitsufuji. <br>
-*ArXiv*, 2609.38776. Sep 2026. <br>
-\[[arxiv](https://arxiv.org/abs/2609.38776)\] \[code\]
-
+(None)
 
 \[[Back to top](#beginning)\]
 
 ## Recent (2021-current) <a name="pub-recent"></a>
 
 ### 2027
+
+> **Distilling diffusion score discrepancy for efficient training data attribution** <br>
+S. Liu, J. Serrà, K.W. Cheuk, J. Kim, W. Choi, Y. Ikemiya, W.-H. Liao, J.W. Ma, & Y. Mitsufuji. <br>
+*Proc. of the Int. Conf. on Learning Representations (ICLR)*, in press. Apr 2027. <br>
+\[[arxiv](https://arxiv.org/abs/2609.38776)\] \[openreview\] \[code\]
 
 > **On the human and computer alignment of attribute-based music matches** <br>
 R. Batlle-Roca, W. Choi, J. Serrà, F. Morreale, W.-H. Liao, X. Serra, E. Gómez, & Y. Mitsufuji. <br>
