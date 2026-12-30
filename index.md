@@ -54,6 +54,10 @@ R. Batlle-Roca, W. Choi, J. Serrà, F. Morreale, W.-H. Liao, X. Serra, E. Gómez
 
 ### 2026
 
+> **Visualising musical influence and attribution in AI-generated gontent** <br>
+F. Morreale, J. Serrà, & Y. Mitsufuji. <br>
+*Patent* US-19/944,711 (Dec 28, 2026).
+
 > **Training data attribution in diffusion models via mirrored unlearning and noise-consistent skew** <br>
 J. Serrà, D. Goswami, F. Morreale, W.-H. Liao, & Y. Mitsufuji. <br>
 *Advances in Neural Information Processing Systems (NeurIPS)*, in press. Dec 2026. <br>
